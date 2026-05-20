@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 18th Birthday Winnieee 🎀</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ffc8dd,#ffe0ef,#fff3f8);
+overflow-x:hidden;
+color:#111;
+}
+
+/* FLOATING BACKGROUND */
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-10;
+top:0;
+left:0;
+}
+
+.bg span{
+position:absolute;
+bottom:-100px;
+font-size:25px;
+animation:float 10s linear infinite;
+opacity:0.7;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:0;
+}
+
+30%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:4.5rem;
+font-family:'Dancing Script',cursive;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+
+from{
+text-shadow:0 0 10px rgba(255,255,255,0.8);
+}
+
+to{
+text-shadow:0 0 25px hotpink;
+}
+
+}
+
+.hero p{
+font-size:1.2rem;
+max-width:700px;
+line-height:1.9;
+margin-top:20px;
+font-weight:500;
+}
+
+.typing{
+margin-top:20px;
+font-size:1.3rem;
+font-weight:bold;
+color:#ff1493;
+height:40px;
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:30px;
+padding:16px 38px;
+border:none;
+border-radius:50px;
+background:#111;
+color:white;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+background:#ff1493;
+}
+
+/* GENERAL */
+
+.section{
+padding:90px 20px;
+text-align:center;
+}
+
+.title{
+font-size:3rem;
+margin-bottom:50px;
+font-family:'Dancing Script',cursive;
+}
+
+.glass{
+background:rgba(255,255,255,0.35);
+backdrop-filter:blur(10px);
+border-radius:30px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* COUNTDOWN */
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.time-box{
+width:130px;
+padding:25px;
+}
+
+.time-box h2{
+font-size:2.5rem;
+color:#ff1493;
+}
+
+/* LETTER */
+
+.letter{
+max-width:850px;
+margin:auto;
+padding:35px;
+line-height:2;
+font-size:1.1rem;
+display:none;
+animation:fade 1.5s;
+font-weight:500;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+padding:30px 20px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+.card h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+/* TIMELINE */
+
+.timeline{
+max-width:800px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.timeline-item{
+padding:25px;
+font-weight:600;
+}
+
+/* CAKE */
+
+.cake{
+font-size:130px;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+}
+
+/* CHAT */
+
+.chat{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.msg{
+padding:15px 20px;
+border-radius:25px;
+font-weight:500;
+max-width:75%;
+}
+
+.left{
+background:white;
+align-self:flex-start;
+}
+
+.right{
+background:#111;
+color:white;
+align-self:flex-end;
+}
+
+/* HEART GAME */
+
+#game-area{
+position:relative;
+height:400px;
+overflow:hidden;
+margin-top:30px;
+}
+
+/* COMPLIMENT */
+
+.compliment-box{
+max-width:700px;
+margin:auto;
+padding:35px;
+font-size:1.2rem;
+font-weight:bold;
+line-height:1.8;
+}
+
+/* FINAL */
+
+.final{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:30px;
+text-align:center;
+}
+
+.final h1{
+font-size:5rem;
+font-family:'Dancing Script',cursive;
+}
+
+.final p{
+max-width:850px;
+font-size:1.3rem;
+line-height:2.2;
+font-weight:500;
+margin-top:30px;
+}
+
+/* TOP BUTTON */
+
+.top-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#111;
+color:white;
+padding:14px 18px;
+border-radius:50%;
+cursor:pointer;
+font-size:20px;
+}
+
+/* CONFETTI */
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall linear forwards;
+z-index:999;
+}
+
+@keyframes fall{
+
+to{
+transform:translateY(110vh) rotate(720deg);
+opacity:0;
+}
+
+}
+
+/* STARS */
+
+#stars{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+overflow:hidden;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+
+from{
+opacity:0.2;
+transform:scale(1);
+}
+
+to{
+opacity:1;
+transform:scale(1.5);
+}
+
+}
+
+/* FINAL HEARTS */
+
+.final-heart{
+position:absolute;
+bottom:-50px;
+font-size:25px;
+animation:heartFloat 8s linear forwards;
+opacity:0.8;
+}
+
+@keyframes heartFloat{
+
+0%{
+transform:translateY(0) scale(1);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) scale(1.4);
+opacity:0;
+}
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.title{
+font-size:2.3rem;
+}
+
+.final h1{
+font-size:3rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg">
+
+<span style="left:5%; animation-delay:0s;">💖</span>
+<span style="left:15%; animation-delay:2s;">🎀</span>
+<span style="left:28%; animation-delay:4s;">🌸</span>
+<span style="left:40%; animation-delay:1s;">💕</span>
+<span style="left:55%; animation-delay:5s;">✨</span>
+<span style="left:70%; animation-delay:3s;">💗</span>
+<span style="left:85%; animation-delay:6s;">🫶</span>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Happy 18th Birthday Winnieee 🎂</h1>
+
+<p>
+Today belongs to the cutest, sweetest, most precious human everrr 💖
+This whole website is just a tiny reminder of how special you are 🥹
+</p>
+
+<div class="typing" id="typing"></div>
+
+<button class="btn" onclick="openLetter()">
+Open Surprise 💌
+</button>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<section class="section">
+
+<h1 class="title">Birthday Countdown ⏳</h1>
+
+<div class="countdown">
+
+<div class="time-box glass">
+<h2 id="days">00</h2>
+<p>Days</p>
+</div>
+
+<div class="time-box glass">
+<h2 id="hours">00</h2>
+<p>Hours</p>
+</div>
+
+<div class="time-box glass">
+<h2 id="minutes">00</h2>
+<p>Minutes</p>
+</div>
+
+<div class="time-box glass">
+<h2 id="seconds">00</h2>
+<p>Seconds</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- LETTER -->
+
+<section class="section">
+
+<h1 class="title">A Letter For Winnieee 💖</h1>
+
+<div class="letter glass" id="letter">
+
+<p>
+
+To my Winnieee, on your very special 18th birthday 💌✨
+Eighteen. Finally an adult… but still my same cute, lovable bestie forever 🥹💗
+It honestly feels so unreal watching you grow🥹 and I’m so lucky that I got to be part of your life and your memories!
+Thank you for being my comfort person, my happiness, my favorite notification, and the one who made even ordinary days feel special. Every moment with you-the laughs, the games, the random talks, the chaos — became memories I’ll keep forever🫠. 
+I hope your 18th year becomes the prettiest chapter of your life. I hope you smile more, shine brighter, achieve everything you dream of, and always remember how deeply loved you are😁. 
+And no matter how old we grow, promise me we’ll still stay the same us-annoying each other, laughing over dumb things, and being there through everything✨. 
+Happie 18th Birthday, Winnieee💗
+You’ll always be one of the most special people in my whole world 🥹💗!! So exited for the dayy todayyy can't wait to give u gifttt!!!!
+
+</p>
+
+</div>
+
+</section>
+
+<!-- REASONS -->
+
+<section class="section">
+
+<h1 class="title">Reasons Why You're Amazing 🌷</h1>
+
+<div class="cards">
+
+<div class="card glass"><h1>🎮</h1><p>Best gaming partner everrr</p></div>
+<div class="card glass"><h1>💖</h1><p>Literal comfort person</p></div>
+<div class="card glass"><h1>🌸</h1><p>Makes every day happier</p></div>
+<div class="card glass"><h1>✨</h1><p>Always there no matter what</p></div>
+<div class="card glass"><h1>🫶</h1><p>The sweetest bestie ever</p></div>
+<div class="card glass"><h1>🎀</h1><p>The cutest human alive</p></div>
+
+</div>
+
+</section>
+
+<!-- 18 THINGS -->
+
+<section class="section">
+
+<h1 class="title">18 Things I Love About Winnieee 💕</h1>
+
+<div class="cards">
+
+<div class="card glass"><h1>1</h1><p>Your smile 🌸</p></div>
+<div class="card glass"><h1>2</h1><p>Your caring heart 💖</p></div>
+<div class="card glass"><h1>3</h1><p>Your cute reactions 😭</p></div>
+<div class="card glass"><h1>4</h1><p>Your gaming skills 🎮</p></div>
+<div class="card glass"><h1>5</h1><p>Your wholesome energy ✨</p></div>
+<div class="card glass"><h1>6</h1><p>Your kindness 🌷</p></div>
+<div class="card glass"><h1>7</h1><p>Your random chaos 😂</p></div>
+<div class="card glass"><h1>8</h1><p>Your support 🫶</p></div>
+<div class="card glass"><h1>9</h1><p>Your comfort 💕</p></div>
+<div class="card glass"><h1>10</h1><p>Your late night talks 🌙</p></div>
+<div class="card glass"><h1>11</h1><p>Your cute anger 😤</p></div>
+<div class="card glass"><h1>12</h1><p>Your positivity ☀️</p></div>
+<div class="card glass"><h1>13</h1><p>Your adorable personality 🎀</p></div>
+<div class="card glass"><h1>14</h1><p>Your loyalty 💖</p></div>
+<div class="card glass"><h1>15</h1><p>Your laugh 🥹</p></div>
+<div class="card glass"><h1>16</h1><p>Your friendship 🌸</p></div>
+<div class="card glass"><h1>17</h1><p>Every memory with you ✨</p></div>
+<div class="card glass"><h1>18</h1><p>Simply YOU 💕</p></div>
+
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final">
+
+<h1>The End...? 💖</h1>
+
+<p>
+
+Nopeee 😤✨ because memories with you never really end 🌸
+
+This website may finish here, but our friendship, gaming nights, random laughs and cute moments will continue foreverrr 💕
+
+Thank you for being one of the best things that ever happened to me 🫶
+
+</p>
+
+<button class="btn" onclick="finalSurprise()">
+Final Surprise 🎁
+</button>
+
+</section>
+
+<!-- ENDING SCREEN -->
+
+<div id="ending-screen" style="
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(to bottom,#060816,#0f1020,#1c1130);
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+overflow:hidden;
+z-index:99999;
+text-align:center;
+padding:20px;
+">
+
+<div id="stars"></div>
+
+<h1 id="ending-title" style="
+font-size:5rem;
+font-family:'Dancing Script',cursive;
+color:white;
+opacity:0;
+transition:2s;
+text-shadow:0 0 25px #ff8fd2;
+">
+Winnieee 💖
+</h1>
+
+<p id="ending-message" style="
+max-width:850px;
+margin-top:30px;
+font-size:1.3rem;
+line-height:2.3;
+color:white;
+opacity:0;
+transition:3s;
+font-weight:500;
+">
+
+In every lifetime, I’d still choose you as my best friend 🥹💖
+
+Thank you for all the laughs, comfort, gaming nights, chaos and memories 🌸
+
+Some people enter life and become memories...
+but you became home ✨
+
+</p>
+
+<div id="meter-box" style="
+margin-top:50px;
+width:85%;
+max-width:700px;
+opacity:0;
+transition:3s;
+">
+
+<h2 style="
+color:white;
+margin-bottom:20px;
+font-size:2rem;
+font-family:'Dancing Script',cursive;
+">
+How Much Winnieee Means 💕
+</h2>
+
+<div style="
+width:100%;
+height:35px;
+background:rgba(255,255,255,0.15);
+border-radius:50px;
+overflow:hidden;
+">
+
+<div id="meter-fill" style="
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#ff4fa3,#ffd1ea);
+transition:5s;
+border-radius:50px;
+"></div>
+
+</div>
+
+<h2 id="meter-text" style="
+margin-top:20px;
+color:#ffd6ec;
+font-size:1.4rem;
+">
+0%
+</h2>
+
+</div>
+
+<h1 id="forever-text" style="
+margin-top:60px;
+font-size:3rem;
+font-family:'Dancing Script',cursive;
+color:#ffb6d9;
+opacity:0;
+transition:4s;
+text-shadow:0 0 20px #ff69b4;
+">
+
+Some friendships are written in the stars ✨
+
+</h1>
+
+</div>
+
+<script>
+
+/* TYPING */
+
+const texts = [
+"Best Friend 💖",
+"Gaming Partner 🎮",
+"My Comfort Person 🌸",
+"The Cutest Human Ever 🎀"
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+
+if(count === texts.length){
+count = 0;
+}
+
+currentText = texts[count];
+letter = currentText.slice(0, ++index);
+
+document.getElementById("typing").textContent = letter;
+
+if(letter.length === currentText.length){
+
+count++;
+index = 0;
+setTimeout(type,1500);
+
+}else{
+
+setTimeout(type,100);
+
+}
+
+})();
+
+/* COUNTDOWN */
+
+const birthday = new Date("May 21, 2026 00:00:00").getTime();
+
+setInterval(()=>{
+
+const now = new Date().getTime();
+const gap = birthday - now;
+
+const days = Math.floor(gap/(1000*60*60*24));
+const hours = Math.floor((gap%(1000*60*60*24))/(1000*60*60));
+const minutes = Math.floor((gap%(1000*60*60))/(1000*60));
+const seconds = Math.floor((gap%(1000*60))/1000);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+},1000);
+
+/* LETTER */
+
+function openLetter(){
+
+document.getElementById("letter").style.display = "block";
+
+window.scrollTo({
+top:850,
+behavior:"smooth"
+});
+
+confetti();
+
+}
+
+/* CONFETTI */
+
+function confetti(){
+
+for(let i=0;i<120;i++){
+
+let conf = document.createElement("div");
+
+conf.classList.add("confetti");
+
+document.body.appendChild(conf);
+
+conf.style.left = Math.random()*100 + "vw";
+
+conf.style.background =
+`hsl(${Math.random()*360},100%,70%)`;
+
+conf.style.width =
+conf.style.height =
+Math.random()*8 + 5 + "px";
+
+conf.style.animationDuration =
+(Math.random()*3 + 2) + "s";
+
+setTimeout(()=>{
+conf.remove();
+},5000);
+
+}
+
+}
+
+/* FINAL SURPRISE */
+
+function finalSurprise(){
+
+document.getElementById("ending-screen").style.display = "flex";
+
+for(let i=0;i<120;i++){
+
+const star = document.createElement("div");
+
+star.classList.add("star");
+
+star.style.width = Math.random()*4 + "px";
+star.style.height = star.style.width;
+
+star.style.left = Math.random()*100 + "%";
+star.style.top = Math.random()*100 + "%";
+
+star.style.animationDuration =
+(Math.random()*3 + 2) + "s";
+
+document.getElementById("stars").appendChild(star);
+
+}
+
+setTimeout(()=>{
+document.getElementById("ending-title").style.opacity = "1";
+},1000);
+
+setTimeout(()=>{
+document.getElementById("ending-message").style.opacity = "1";
+},2500);
+
+setTimeout(()=>{
+
+document.getElementById("meter-box").style.opacity = "1";
+
+document.getElementById("meter-fill").style.width = "100%";
+
+animateMeter();
+
+},4500);
+
+setTimeout(()=>{
+document.getElementById("forever-text").style.opacity = "1";
+},11000);
+
+setInterval(createEndingHeart,700);
+
+}
+
+/* METER */
+
+function animateMeter(){
+
+let percentages = [
+"10%",
+"25%",
+"40%",
+"75%",
+"99%",
+"1000000000%"
+];
+
+let i = 0;
+
+let interval = setInterval(()=>{
+
+document.getElementById("meter-text").innerHTML =
+percentages[i];
+
+i++;
+
+if(i >= percentages.length){
+
+clearInterval(interval);
+
+document.getElementById("meter-text").innerHTML =
+"Too Precious To Measure 🥹💖";
+
+}
+
+},900);
+
+}
+
+/* FLOATING HEARTS */
+
+function createEndingHeart(){
+
+const heart = document.createElement("div");
+
+heart.classList.add("final-heart");
+
+heart.innerHTML = "💖";
+
+heart.style.left = Math.random()*100 + "vw";
+
+heart.style.fontSize =
+(Math.random()*20 + 20) + "px";
+
+document.getElementById("ending-screen").appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+</script>
+
+</body>
+</html>
